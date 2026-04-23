@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TEC IMPORTS</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f5f5f5; }
+    header { background: #000; color: white; padding: 20px; text-align: center; }
+    .container { padding: 20px; max-width: 500px; margin: auto; }
+    .card {
+      background: white; border-radius: 15px; padding: 20px; text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    img { width: 100%; border-radius: 10px; }
+    video { width: 100%; border-radius: 10px; margin-top: 10px; }
+
+    .btn {
+      display: block;
+      background: #25D366; color: white; padding: 12px;
+      border-radius: 8px; text-decoration: none; margin-top: 15px;
+      font-weight: bold;
+    }
+    .btn:hover { background: #1ebe5d; }
+
+    .promo {
+      color: red;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .timer {
+      font-size: 20px;
+      font-weight: bold;
+      color: #ff0000;
+      margin-top: 10px;
+    }
+
+    .rating {
+      margin-top: 10px;
+      font-size: 18px;
+      color: #ffaa00;
+    }
+
+    footer { text-align: center; padding: 15px; background: #000; color: white; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>TEC IMPORTS</h1>
+  <p>🔥 Promoção Relâmpago 🔥</p>
+</header>
+
+<div class="container">
+  <div class="card">
+    <img src="file_00000000a8d4720eaf7cfd591bbc7fa1" alt="Fone de ouvido">
+
+    <h2>Fone de Ouvido Bluetooth</h2>
+
+    <div class="rating">⭐⭐⭐⭐☆ (4,5) | 286 vendas</div>
+
+    <p class="promo">⚡ OFERTA LIMITADA ⚡</p>
+    <div class="timer" id="countdown">Carregando...</div>
+
+    <p><strong>R$ 18,99</strong></p>
+
+    <video controls>
+      <source src="WhatsApp Video 2026-04-23 at 16.56.10.mp4" type="video/mp4">
+      Seu navegador não suporta vídeo.
+    </video>
+
+    <a class="btn" 
+       href="https://wa.me/5518997374341?text=Olá,%20quero%20comprar%20o%20fone%20de%20R$18,99" 
+       target="_blank">
+      Comprar no WhatsApp
+    </a>
+  </div>
+</div>
+
+<footer>
+  <p>©️ 2026 TEC IMPORTS - Todos os direitos reservados</p>
+</footer>
+
+<script>
+  // CONTADOR DE 10 MINUTOS
+  let tempo = 600; 
+
+  function atualizarContador() {
+    let minutos = Math.floor(tempo / 60);
+    let segundos = tempo % 60;
+
+    document.getElementById("countdown").innerHTML =
+      "⏳ Termina em: " + minutos + "m " + segundos + "s";
+
+    if (tempo > 0) {
+      tempo--;
+    } else {
+      document.getElementById("countdown").innerHTML = "❌ Promoção encerrada";
+    }
+  }
+
+  setInterval(atualizarContador, 1000);
+</script>
+
+</body>
+</html>
